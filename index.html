@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Cursinho on-line do Professor Dênis — Home</title>
+  <meta name="description" content="Plataforma divertida para estudar Matemática, Física, ENEM, SSA e Concursos." />
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav>
+    <div class="container nav-inner">
+      <div class="brand">
+        <div class="logo">Σ</div>
+        Cursinho on-line do Professor Dênis
+      </div>
+      <div class="links">
+        <a href="index.html">Home</a>
+        <a href="enem.html">ENEM</a>
+        <a href="ssa.html">SSA</a>
+        <a href="concursos.html">Concursos</a>
+      </div>
+      <button class="theme-toggle">🌙</button>
+    </div>
+  </nav>
+
+  <header class="hero container">
+    <span class="pill">Estudos divertidos</span>
+    <h1>Aprenda Matemática e Física com o Professor Dênis <br> para ENEM, SSA e Concursos!</h1>
+    <p>Um cursinho online cheio de recursos, simulados e ferramentas interativas para você mandar bem.</p>
+    <div class="cta">
+      <a class="btn primary" href="enem.html">Ir para ENEM</a>
+      <a class="btn secondary" href="#cards">Explorar Trilhas</a>
+    </div>
+    <div class="sparkle"></div>
+  </header>
+
+  <section id="cards" class="container">
+    <div class="section-title">
+      <h2>Disciplinas e Trilhas</h2>
+      <span class="subtitle">Escolha o que estudar</span>
+    </div>
+    <div class="grid">
+      <div class="card col-4" id="mat">
+        <span class="badge">📐 Matemática</span>
+        <h3>Equações, funções e mais</h3>
+        <div class="actions">
+          <span class="chip">Bhaskara</span>
+          <span class="chip">Funções</span>
+          <a class="mini-link" href="index.html#bhaskara">Ir para calculadora</a>
+        </div>
+      </div>
+
+      <div class="card col-4" id="fis">
+        <span class="badge">⚡ Física</span>
+        <h3>Movimento, energia, ondas</h3>
+        <div class="actions">
+          <span class="chip">MRU</span>
+          <span class="chip">Dinâmica</span>
+          <a class="mini-link" href="index.html#mru">Ir para calculadora</a>
+        </div>
+      </div>
+
+      <div class="card col-4" id="enem-card">
+        <span class="badge">📘 ENEM</span>
+        <h3>Simulados e revisões</h3>
+        <p>Tempo restante até o ENEM:</p>
+        <p id="contador"></p>
+        <div class="actions">
+          <a class="mini-link" href="enem.html">Ir para página ENEM</a>
+        </div>
+      </div>
+
+      <div class="card col-6" id="ssa-card">
+        <span class="badge">🎯 SSA</span>
+        <h3>Questões comentadas</h3>
+        <p>Material focado nas provas de SSA e seleção de universidades.</p>
+        <div class="actions">
+          <a class="mini-link" href="ssa.html">Ir para SSA</a>
+        </div>
+      </div>
+
+      <div class="card col-6" id="concursos-card">
+        <span class="badge">🏆 Concursos</span>
+        <h3>Foque nos editais</h3>
+        <p>Plano de estudos e simulados para concursos públicos.</p>
+        <div class="actions">
+          <a class="mini-link" href="concursos.html">Ir para Concursos</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- QUIZ -->
+  <section class="container">
+    <div class="section-title">
+      <h2>Mini Quiz</h2>
+      <span class="subtitle">Teste rápido</span>
+    </div>
+    <p><b>Pergunta:</b> Qual é a fórmula de Bhaskara?</p>
+    <button class="btn secondary quiz">Mostrar Resposta</button>
+    <p id="resposta" class="hidden">x = (-b ± √(b² - 4ac)) / 2a</p>
+  </section>
+
+  <!-- CALCULADORA BHASKARA -->
+  <section class="container" id="bhaskara">
+    <div class="section-title">
+      <h2>Calculadora de Bhaskara</h2>
+      <span class="subtitle">Resolva equações do 2º grau</span>
+    </div>
+    <p>Equação: ax² + bx + c = 0</p>
+    <input type="number" id="a" placeholder="a"> 
+    <input type="number" id="b" placeholder="b"> 
+    <input type="number" id="c" placeholder="c">
+    <button class="btn primary" id="btnBhaskara">Calcular</button>
+    <p id="resultadoBhaskara"></p>
+  </section>
+
+  <!-- CALCULADORA MRU -->
+  <section class="container" id="mru">
+    <div class="section-title">
+      <h2>Calculadora de MRU</h2>
+      <span class="subtitle">Movimento Retilíneo Uniforme</span>
+    </div>
+    <p>Fórmula: S = S0 + v * t</p>
+    <input type="number" id="s0" placeholder="Posição inicial (S0)">
+    <input type="number" id="v" placeholder="Velocidade (v)">
+    <input type="number" id="t" placeholder="Tempo (t)">
+    <button class="btn primary" id="btnMRU">Calcular</button>
+    <p id="resultadoMRU"></p>
+
+    <!-- Mini animação MRU -->
+    <div class="mru-visual">
+      <div class="track"><div id="dot" class="dot"></div></div>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 — Cursinho on-line do Professor Dênis | Desenvolvido com 💙</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
